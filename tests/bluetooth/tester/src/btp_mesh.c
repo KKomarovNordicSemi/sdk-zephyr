@@ -1102,26 +1102,26 @@ static const struct bt_mesh_model vnd_models[] = {
 static const struct bt_mesh_elem elements[] = {
 	BT_MESH_ELEM(0, primary_models, vnd_models),
 #if defined(CONFIG_BT_MESH_DFD_SRV)
-	BT_MESH_ELEM(0, dfu_distributor_models, BT_MESH_MODEL_NONE),
+	BT_MESH_ELEM(1, dfu_distributor_models, BT_MESH_MODEL_NONE),
 #endif
 #if defined(CONFIG_BT_MESH_DFU_SRV)
-	BT_MESH_ELEM(0, dfu_target_models, BT_MESH_MODEL_NONE),
+	BT_MESH_ELEM(2, dfu_target_models, BT_MESH_MODEL_NONE),
 #endif
 #if defined(CONFIG_BT_MESH_BLOB_CLI)
-	BT_MESH_ELEM(0, blob_client_models, BT_MESH_MODEL_NONE),
+	BT_MESH_ELEM(3, blob_client_models, BT_MESH_MODEL_NONE),
 #endif
 };
 
 static const struct bt_mesh_elem elements_alt[] = {
 	BT_MESH_ELEM(0, primary_models_alt, vnd_models),
 #if defined(CONFIG_BT_MESH_DFD_SRV)
-	BT_MESH_ELEM(0, dfu_distributor_models, BT_MESH_MODEL_NONE),
+	BT_MESH_ELEM(1, dfu_distributor_models, BT_MESH_MODEL_NONE),
 #endif
 #if defined(CONFIG_BT_MESH_DFU_SRV)
-	BT_MESH_ELEM(0, dfu_target_models, BT_MESH_MODEL_NONE),
+	BT_MESH_ELEM(2, dfu_target_models, BT_MESH_MODEL_NONE),
 #endif
 #if defined(CONFIG_BT_MESH_BLOB_CLI)
-	BT_MESH_ELEM(0, blob_client_models, BT_MESH_MODEL_NONE),
+	BT_MESH_ELEM(3, blob_client_models, BT_MESH_MODEL_NONE),
 #endif
 };
 
